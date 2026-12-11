@@ -35,8 +35,3 @@ Importe o repositório em um novo projeto na Vercel e selecione **Next.js**. Se 
 
 A cartilha segue as páginas 6–101 de `Cartilha_compressed.pdf`. O capítulo Orientação contém 14 diretrizes no corpo do PDF, embora o sumário indique 15. A versão web segue a contagem do corpo.
 
-## Referências de experiência
-
-- [Monet 100](https://100yearsmonet.com/) para a ideia de um percurso contínuo por obras. [Artigo técnico do autor](https://dev.to/galiy/how-i-built-monet-100-walking-on-water-through-monets-paintings-with-blender-and-threejs-5b5g).
-- [Atlas Motion](https://atlasmotion.com/) para a navegação por etapas durante a rolagem.
-- A referência [Patronus](https://my.wizardingworld.com/patronus) redirecionou para o portal Harry Potter.

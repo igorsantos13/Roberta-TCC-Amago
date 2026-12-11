@@ -152,6 +152,8 @@ button {color:inherit;cursor:pointer}
   .route-console {padding-bottom:4px}
 }
 @media (max-width:359px) {
+  .tour-header,.tour-header nav {gap:4px}
+  .tour-header .header-link,.tour-header .reading-toggle {font-size:var(--caption)}
   .tour-route[data-live="true"] .route-stop {font-size:.75rem}
   .route-map {margin-inline:-8px}
 }

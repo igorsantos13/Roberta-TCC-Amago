@@ -16,7 +16,7 @@ function PlateImage({ stop, ...props }) {
   return <img src={'/ambientes/' + stop.image + '.webp'} alt={stop.alt} width={stop.width} height={stop.height} {...props} />;
 }
 
-export default function Experience({ children }) {
+export default function Experience({ children, navigationLinks }) {
   const route = useRef(null);
   const stage = useRef(null);
   const worldHost = useRef(null);
@@ -165,7 +165,7 @@ export default function Experience({ children }) {
                 <span className="brand-mark" aria-hidden="true" /> Âmago
               </a>
               <nav aria-label="Navegação principal">
-                <a className="header-link" href="#cartilha">Cartilha</a>
+                {navigationLinks}
                 {systemReduced === false && worldStatus !== "failed" &&
                   <button className="reading-toggle" type="button" onClick={toggleReading}>{want3D ? "Modo leitura" : "Voltar ao 3D"}</button>}
               </nav>

@@ -128,6 +128,7 @@ function ClosingNotes() {
       <p>Projetar espaços inclusivos exige reconhecer que as pessoas possuem diferentes formas de perceber, compreender e utilizar os ambientes. Não existe uma solução única capaz de atender igualmente a todos, mas existem estratégias que podem ampliar as possibilidades de conforto, autonomia, segurança e participação.</p>
       <p>As diretrizes apresentadas nesta cartilha buscam auxiliar profissionais e estudantes na identificação de aspectos do ambiente construído que podem interferir na experiência dos usuários. Sua aplicação deve considerar as características de cada projeto, as atividades desenvolvidas e, sempre que possível, a participação das próprias pessoas que utilizarão os espaços.</p>
       <p>A arquitetura inclusiva não consiste em criar ambientes exclusivos para determinados grupos, mas em ampliar as possibilidades de uso e permanência para diferentes pessoas. Projetar para a diversidade é reconhecer que os espaços devem acolher diferentes maneiras de existir e vivenciar o mundo.</p>
+      <a className="cart-research-link" href="/pesquisa" target="_blank" rel="noopener noreferrer">Ler a pesquisa do TCC</a>
       <details className="cart-guidelines">
         <summary>Referências bibliográficas</summary>
         <ul>{references.map(reference => <li key={reference}>{reference}</li>)}</ul>
@@ -150,6 +151,7 @@ export default function Companion() {
             ))}
           </ol>
         </nav>
+        <a className="cart-research-link" href="/pesquisa" target="_blank" rel="noopener noreferrer">Pesquisa do TCC</a>
       </header>
       {chapters.map((chapter, index) => <Chapter key={chapter.id} chapter={chapter} index={index} />)}
       <ClosingNotes />
@@ -160,12 +162,10 @@ export default function Companion() {
             <h3>Âmago</h3>
             <p>Cartilha de Roberta dos Santos Alves · Orientação de Denise Telles</p>
           </div>
-          <nav aria-label="Referências visuais da exposição" className="cart-colophon-links">
-            <a href="https://100yearsmonet.com/">Monet 100</a>
-            <a href="https://atlasmotion.com/">Atlas Motion</a>
-            <a href="https://my.wizardingworld.com/patronus">Patronus</a>
+          <nav aria-label="Links do Âmago" className="cart-colophon-links">
+            <a href="/pesquisa" target="_blank" rel="noopener noreferrer">Pesquisa do TCC</a>
+            <a href="#inicio">Voltar ao início</a>
           </nav>
-          <a href="#inicio">Voltar ao início</a>
         </div>
       </footer>
       <noscript><style>{`
