@@ -1,0 +1,48 @@
+{
+  "id": "neurodiversidade",
+  "title": "Neurodiversidade e Arquitetura",
+  "heading": "Arquitetura para diferentes formas de perceber",
+  "intro": [
+    "A arquitetura está presente em grande parte das atividades cotidianas. Os espaços que frequentamos influenciam a maneira como nos movimentamos, interagimos, sentimos e realizamos nossas atividades. Mais do que organizar ambientes e atender a funções, projetar significa considerar as pessoas que irão vivenciá-los.",
+    "Entretanto, nem todas as pessoas percebem e respondem ao ambiente da mesma maneira. Características individuais, experiências, hábitos e formas de processamento das informações podem modificar a relação de cada pessoa com o espaço construído (Pallasmaa, 2011; Tuan, 1983)."
+  ],
+  "media": [
+    {
+      "type": "image",
+      "image": {
+        "src": "/cartilha/neurodiversidade-percurso.webp",
+        "width": 1229,
+        "height": 820,
+        "alt": "Pessoa em um caminho curvo que chega a um banco abrigado por uma cobertura, entre árvores e elementos sensoriais"
+      }
+    },
+    {
+      "type": "image",
+      "image": {
+        "src": "/cartilha/neurodiversidade-percepcoes.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Três pessoas de perfil ligadas por círculos, cada uma com padrões e materiais distintos no cabelo e na roupa"
+      }
+    }
+  ],
+  "notes": [
+    {
+      "title": "O que é neurodiversidade?",
+      "text": [
+        "O conceito de neurodiversidade reconhece que existem diferentes formas de funcionamento neurológico e de experiência humana. O termo ganhou visibilidade a partir das discussões de Judy Singer, no final da década de 1990, e propõe compreender essas diferenças como parte da diversidade humana, em vez de considerá-las apenas como desvios de um padrão único (Singer, 1999).",
+        "Nesse contexto, os termos neurotípico e neurodivergente são utilizados para diferenciar, respectivamente, pessoas cujo funcionamento neurológico corresponde ao padrão socialmente esperado e pessoas que apresentam formas distintas de desenvolvimento e processamento.",
+        "A neurodivergência abrange diferentes condições e perfis, como o Transtorno do Espectro Autista (TEA) e o Transtorno do Desenvolvimento da Coordenação (TDC), entre outros. Cada pessoa apresenta características próprias, portanto, não é possível estabelecer uma única maneira de perceber, sentir ou interagir com o ambiente."
+      ]
+    },
+    {
+      "title": "Por que considerar essas diferenças na arquitetura?",
+      "text": [
+        "Os ambientes podem facilitar ou dificultar atividades cotidianas. Ruídos intensos, excesso de informações visuais, odores marcantes, superfícies desconfortáveis ou percursos pouco compreensíveis podem interferir na experiência de permanência e circulação.",
+        "Essas situações não afetam todas as pessoas da mesma maneira. Um estímulo agradável para alguém pode provocar desconforto em outra pessoa. Por isso, projetar espaços inclusivos exige reconhecer a diversidade de experiências e oferecer condições para que diferentes pessoas possam utilizar os ambientes com conforto, autonomia e segurança.",
+        "A arquitetura não elimina as diferenças individuais, mas pode evitar que o próprio espaço se transforme em uma barreira. É a partir dessa compreensão que são apresentadas as cinco dimensões abordadas nesta cartilha: visão, tato, olfato, audição e orientação espacial."
+      ]
+    }
+  ],
+  "guidelines": []
+}

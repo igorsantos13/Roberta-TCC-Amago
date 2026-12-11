@@ -1,0 +1,339 @@
+{
+  "id": "visao",
+  "title": "Visão",
+  "heading": "A experiência visual do espaço",
+  "intro": [
+    "A visão é um dos sentidos utilizados para reconhecer, interpretar e compreender o ambiente. Por meio dela, identificamos objetos, cores, formas, distâncias, movimentos e características dos espaços. A iluminação e a organização visual também influenciam a maneira como percebemos e utilizamos os ambientes.",
+    "A experiência visual não depende apenas da presença de luz ou da capacidade de enxergar. A intensidade dos estímulos, a quantidade de informações, os contrastes e a organização dos elementos podem interferir na compreensão e no conforto visual.",
+    "Para algumas pessoas neurodivergentes, determinados estímulos visuais podem ser percebidos com maior intensidade ou provocar desconforto.",
+    "Ambientes com excesso de informações, iluminação inadequada ou muitos elementos concorrentes podem dificultar a concentração e a permanência.",
+    "Isso não significa que todos os indivíduos apresentem as mesmas sensibilidades. O importante é compreender que a organização visual do ambiente participa diretamente da experiência espacial."
+  ],
+  "media": [
+    {
+      "type": "comparison",
+      "title": "Comparativo de espaços · Biblioteca",
+      "before": {
+        "src": "/cartilha/visao-biblioteca-estimulos.webp",
+        "width": 1550,
+        "height": 872,
+        "alt": "Biblioteca com padrões intensos, luminárias direcionais, várias placas e piso reflexivo",
+        "label": "Excesso de estímulos",
+        "description": "Excesso de informações, iluminação inadequada, reflexos e contrastes intensos podem provocar desconforto e dificultar a concentração. A falta de organização visual também pode tornar o ambiente mais cansativo e prejudicar a identificação de seus elementos."
+      },
+      "after": {
+        "src": "/cartilha/visao-biblioteca-conforto.webp",
+        "width": 1550,
+        "height": 872,
+        "alt": "Biblioteca com luminárias difusas, controle de luz nas janelas, sinalização simples e piso fosco",
+        "label": "Conforto visual",
+        "description": "Ambientes com iluminação equilibrada, organização visual e controle de contrastes favorecem a compreensão do espaço e o conforto dos usuários. A distribuição adequada dos elementos também contribui para reduzir estímulos concorrentes e facilitar a permanência no ambiente."
+      }
+    },
+    {
+      "type": "image",
+      "image": {
+        "src": "/cartilha/visao-experiencia.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Pessoa observa referências de um percurso com banco, árvore, porta e formas coloridas"
+      }
+    }
+  ],
+  "guidelines": [
+    {
+      "title": "Iluminação uniforme",
+      "description": "Planejar uma iluminação uniforme e controlável, evitando diferenças excessivas de luminosidade entre áreas próximas.",
+      "items": [
+        "Distribuir luminárias de maneira regular no teto.",
+        "Usar sensores que ajustem automaticamente a iluminação artificial.",
+        "Usar sancas de gesso, perfis de LED ou luminárias voltadas para o teto.",
+        "Usar pinturas e revestimentos foscos em paredes, pisos e tetos.",
+        "Adotar níveis de iluminação semelhantes em corredores, salas e áreas de circulação, evitando mudanças bruscas de luminosidade."
+      ],
+      "image": {
+        "src": "/cartilha/visao-diretriz-01.webp",
+        "width": 1050,
+        "height": 700,
+        "alt": "Biblioteca com luminárias distribuídas regularmente e iluminação semelhante entre a sala e o corredor"
+      }
+    },
+    {
+      "title": "Luz natural controlada",
+      "description": "Aproveitar os benefícios da luz natural sem permitir incidência solar direta excessiva.",
+      "items": [
+        "Prever prolongamentos da cobertura sobre as aberturas.",
+        "Usar árvores, trepadeiras ou pérgolas vegetadas próximas às aberturas.",
+        "Especificar vidros com propriedades de controle solar.",
+        "Usar elementos horizontais ou verticais nas fachadas."
+      ],
+      "image": {
+        "src": "/cartilha/visao-diretriz-02.webp",
+        "width": 1050,
+        "height": 700,
+        "alt": "Edifício com brises na fachada e árvores próximas às aberturas"
+      }
+    },
+    {
+      "title": "Equilíbrio de cores e padrões",
+      "description": "Controlar a quantidade de cores e padrões utilizados em um mesmo ambiente, evitando que diferentes elementos disputem simultaneamente a atenção.",
+      "items": [
+        "Usar uma única parede com cor contrastante como ponto de interesse.",
+        "Usar pisos e revestimentos com cores e texturas semelhantes.",
+        "Priorizar tonalidades suaves nas superfícies maiores. A cartilha ilustra com Lua de Cristal e Espuma de Leite.",
+        "Utilizar duas ou três cores predominantes no ambiente, mantendo uma composição visual equilibrada e evitando contrastes excessivos."
+      ],
+      "image": {
+        "src": "/cartilha/visao-diretriz-03.webp",
+        "width": 1050,
+        "height": 525,
+        "alt": "Edificação com madeira, azul e rosa predominantes na composição"
+      }
+    },
+    {
+      "title": "Vegetação como referência visual",
+      "description": "Utilizar a vegetação como referência visual de maneira planejada, evitando que ela obstrua percursos ou informações importantes.",
+      "items": [
+        "Selecionar espécies com altura e volume controlados. A cartilha ilustra com espada-de-são-jorge, zamioculca e ficus bambino.",
+        "Utilizar canteiros baixos para diferenciar setores.",
+        "Usar vegetação em paredes estratégicas.",
+        "Posicionar árvores em pátios, jardins ou áreas de convivência para facilitar a identificação e orientação espacial."
+      ],
+      "image": {
+        "src": "/cartilha/visao-diretriz-04.webp",
+        "width": 1050,
+        "height": 926,
+        "alt": "Corredor com canteiros baixos e uma árvore como referência visual"
+      }
+    },
+    {
+      "title": "Cores com função espacial",
+      "description": "Empregar cores para diferenciar setores, destacar elementos ou estabelecer hierarquias.",
+      "items": [
+        "Usar uma cor contrastante em paredes estratégicas.",
+        "Combinar cores de paredes e elementos de sinalização.",
+        "Usar pisos de tonalidades distintas para delimitar espaços.",
+        "Aplicar tonalidades distintas nas paredes de diferentes setores, facilitando a identificação e a orientação dos usuários.",
+        "Utilizar cores específicas nas portas para identificar ambientes com funções diferentes."
+      ],
+      "image": {
+        "src": "/cartilha/visao-diretriz-05.webp",
+        "width": 1050,
+        "height": 892,
+        "alt": "Corredor em que portas e sinalização identificam salas por cor, forma e texto"
+      }
+    },
+    {
+      "title": "Controle do ofuscamento",
+      "description": "Reduzir situações de ofuscamento, principalmente em áreas de circulação, permanência e trabalho.",
+      "items": [
+        "Especificar luminárias com difusores, aletas ou fonte luminosa recuada, evitando lâmpadas expostas no campo de visão.",
+        "Prever persianas reguláveis ou cortinas de tecido difusor para controlar a entrada de luz.",
+        "Utilizar sancas e perfis de iluminação indireta, com a fonte de luz protegida da visão direta.",
+        "Instalar brises, beirais ou marquises para proteger as aberturas da incidência solar direta."
+      ],
+      "image": {
+        "src": "/cartilha/visao-diretriz-06.webp",
+        "width": 1050,
+        "height": 745,
+        "alt": "Ambiente de trabalho com iluminação protegida no teto e brises nas janelas"
+      }
+    },
+    {
+      "title": "Transições de luminosidade",
+      "description": "Evitar contrastes luminosos muito abruptos entre ambientes ou setores próximos.",
+      "items": [
+        "Prever vestíbulos ou halls intermediários entre espaços muito iluminados e ambientes internos.",
+        "Distribuir luminárias também nas passagens e soleiras, evitando trechos escuros entre salas.",
+        "Instalar circuitos dimerizáveis para ajustar a iluminação de setores vizinhos.",
+        "Criar entradas cobertas com marquises ou varandas que façam a transição entre exterior e interior.",
+        "Utilizar proteções solares e elementos difusores nas aberturas próximas às transições."
+      ],
+      "image": {
+        "src": "/cartilha/visao-diretriz-07.webp",
+        "width": 1050,
+        "height": 903,
+        "alt": "Entrada e circulação com mudanças graduais entre luz natural e iluminação interna"
+      }
+    },
+    {
+      "title": "Contraste para identificar",
+      "description": "Criar contraste visual entre elementos importantes e seus fundos, facilitando a identificação de portas, corrimãos, mobiliários, degraus e sinalizações.",
+      "items": [
+        "Especificar corrimãos e barras de apoio que se destaquem visualmente do fundo.",
+        "Escolher assentos, balcões e outros mobiliários com contraste em relação ao piso e às paredes.",
+        "Aplicar faixas de contraste nas bordas dos degraus, com acabamento antiderrapante e sem criar ressaltos.",
+        "Pintar portas ou seus batentes em tonalidade claramente distinta da parede."
+      ],
+      "image": {
+        "src": "/cartilha/visao-diretriz-08.webp",
+        "width": 1050,
+        "height": 950,
+        "alt": "Circulação com contraste visual nos elementos de acesso e apoio"
+      }
+    },
+    {
+      "title": "Percursos diferenciados",
+      "description": "Diferenciar visualmente os principais percursos, utilizando mudanças de materiais, iluminação, cores ou elementos arquitetônicos de maneira organizada.",
+      "items": [
+        "Alinhar luminárias ou perfis de iluminação ao eixo principal de circulação.",
+        "Criar uma faixa de pintura ou revestimento nas paredes que acompanhe o percurso.",
+        "Diferenciar o teto da circulação com um plano de forro contínuo ou mudança organizada de material.",
+        "Utilizar uma faixa contínua de revestimento no piso, nivelada com as superfícies adjacentes."
+      ],
+      "image": {
+        "src": "/cartilha/visao-diretriz-09.webp",
+        "width": 1050,
+        "height": 938,
+        "alt": "Circulação diferenciada por elementos contínuos de iluminação e revestimento"
+      }
+    },
+    {
+      "title": "Referências no percurso",
+      "description": "Permitir que o usuário reconheça sua localização e compreenda para onde está se deslocando.",
+      "items": [
+        "Destacar escadas e núcleos de circulação vertical com uma composição arquitetônica própria.",
+        "Utilizar divisórias envidraçadas onde for adequado manter a percepção de um marco espacial.",
+        "Incorporar painéis ou elementos de materialidade distinta em pontos de mudança de direção.",
+        "Implantar um jardim ou pátio visível em pontos importantes do trajeto.",
+        "Criar nichos de permanência com desenho reconhecível junto aos percursos."
+      ],
+      "image": {
+        "src": "/cartilha/visao-diretriz-10.webp",
+        "width": 1050,
+        "height": 922,
+        "alt": "Percurso com marcos espaciais visíveis e áreas de permanência junto à circulação"
+      }
+    },
+    {
+      "title": "Circulação sem excessos",
+      "description": "Evitar excesso de informações visuais nas áreas de circulação, principalmente em corredores, halls, esperas e espaços de transição.",
+      "items": [
+        "Embutir instalações e organizar cabos em eletrocalhas, shafts ou painéis de fechamento.",
+        "Reservar painéis específicos para avisos, evitando cartazes espalhados pelas paredes.",
+        "Utilizar poucos tipos de revestimento, com padrões discretos e aplicação contínua.",
+        "Criar nichos para bancos, lixeiras e bebedouros, mantendo o corredor visualmente livre."
+      ],
+      "image": {
+        "src": "/cartilha/visao-diretriz-11.webp",
+        "width": 1050,
+        "height": 852,
+        "alt": "Corredor com poucos revestimentos, avisos agrupados e mobiliário em nichos"
+      }
+    },
+    {
+      "title": "Hierarquia da sinalização",
+      "description": "Diferenciar informações principais, secundárias e complementares.",
+      "items": [
+        "Prever suportes e iluminação para que as placas principais permaneçam visíveis e legíveis.",
+        "Diferenciar os níveis de informação por tamanho de placa, tipografia e posição de instalação.",
+        "Instalar placas principais de orientação nos acessos e halls de distribuição.",
+        "Utilizar placas de setor menores, próximas às entradas dos respectivos conjuntos de ambientes."
+      ],
+      "image": {
+        "src": "/cartilha/visao-diretriz-12.webp",
+        "width": 1050,
+        "height": 962,
+        "alt": "Acesso com placas principais em destaque e identificação menor junto aos setores"
+      }
+    },
+    {
+      "title": "Continuidade nas transições",
+      "description": "Evitar mudanças visuais abruptas entre ambientes, principalmente quando houver grandes diferenças de iluminação, cores ou padrões.",
+      "items": [
+        "Manter o mesmo revestimento de piso entre espaços relacionados, quando compatível com seus usos.",
+        "Concentrar padrões mais marcantes em superfícies pontuais, evitando sua substituição brusca em todas as faces do ambiente.",
+        "Criar halls ou pequenos espaços intermediários para introduzir mudanças de material e configuração.",
+        "Repetir uma faixa de pintura, rodapé ou revestimento nas áreas de conexão."
+      ],
+      "image": {
+        "src": "/cartilha/visao-diretriz-13.webp",
+        "width": 1050,
+        "height": 759,
+        "alt": "Áreas de conexão com revestimentos e referências visuais contínuas"
+      }
+    },
+    {
+      "title": "Vegetação equilibrada",
+      "description": "Utilizar a vegetação como referência visual de maneira planejada, evitando que ela obstrua percursos ou informações importantes.",
+      "items": [
+        "Posicionar canteiros e árvores de modo a evitar sombras muito fragmentadas sobre áreas de leitura ou trabalho.",
+        "Selecionar espécies com porte e copa que preservem a leitura de portas, placas e percursos. A cartilha ilustra com flamboyant-mirim, quaresmeira e magnólia rosa.",
+        "Especificar o espaçamento considerando o tamanho adulto das plantas.",
+        "Concentrar o plantio em canteiros definidos, evitando vasos dispersos por todo o ambiente."
+      ],
+      "image": {
+        "src": "/cartilha/visao-diretriz-14.webp",
+        "width": 1050,
+        "height": 926,
+        "alt": "Circulação com vegetação concentrada em canteiros definidos"
+      }
+    },
+    {
+      "title": "Pausa visual",
+      "description": "Prever áreas com menor quantidade de estímulos visuais, possibilitando momentos de menor demanda perceptiva.",
+      "items": [
+        "Utilizar paredes e pisos de acabamento fosco, com cores uniformes e poucos padrões.",
+        "Instalar iluminação indireta ou difusa, com possibilidade de regulagem.",
+        "Incorporar armazenamento fechado e apenas o mobiliário necessário nesses espaços.",
+        "Criar nichos ou pequenas salas de pausa afastadas dos principais fluxos.",
+        "Prever divisórias ou painéis que reduzam a exposição visual às áreas movimentadas."
+      ],
+      "image": {
+        "src": "/cartilha/visao-diretriz-15.webp",
+        "width": 1050,
+        "height": 886,
+        "alt": "Área de pausa visual com mobiliário discreto e iluminação difusa"
+      }
+    },
+    {
+      "title": "Superfícies sem reflexos",
+      "description": "Evitar superfícies excessivamente reflexivas, principalmente quando puderem produzir brilho, reflexos ou distorções visuais.",
+      "items": [
+        "Controlar reflexos em superfícies envidraçadas por meio de sombreamento, posicionamento e escolha do vidro.",
+        "Escolher bancadas, tampos e painéis com acabamento de baixo brilho.",
+        "Especificar ferragens e elementos metálicos com acabamento escovado ou fosco.",
+        "Especificar pisos de acabamento de baixo brilho, compatíveis com a segurança do uso."
+      ],
+      "image": {
+        "src": "/cartilha/visao-diretriz-16.webp",
+        "width": 1050,
+        "height": 792,
+        "alt": "Ambiente com superfícies e mobiliário de acabamento de baixo brilho"
+      }
+    },
+    {
+      "title": "Visão durante o percurso",
+      "description": "Considerar a experiência visual durante o deslocamento, observando o que o usuário encontra em seu campo de visão enquanto circula pelo ambiente.",
+      "items": [
+        "Recuar portas e acessos quando sua abertura puder bloquear a visão do percurso.",
+        "Distribuir a iluminação ao longo de curvas, cruzamentos e mudanças de nível para facilitar sua percepção.",
+        "Criar cantos chanfrados, curvos ou aberturas de visada em mudanças de direção, quando compatíveis com o uso.",
+        "Manter bancos, vasos e equipamentos em faixas laterais ou nichos.",
+        "Posicionar a sinalização antes das bifurcações, dentro do campo de visão de quem se aproxima."
+      ],
+      "image": {
+        "src": "/cartilha/visao-diretriz-17.webp",
+        "width": 1050,
+        "height": 800,
+        "alt": "Percurso com acesso visual às mudanças de direção e mobiliário fora da faixa principal"
+      }
+    },
+    {
+      "title": "Coerência entre espaços",
+      "description": "Utilizar elementos de continuidade para facilitar a compreensão da organização do edifício.",
+      "items": [
+        "Definir uma família de revestimentos para os espaços pertencentes ao mesmo conjunto.",
+        "Padronizar luminárias e sua disposição nas circulações relacionadas.",
+        "Utilizar a mesma linguagem de placas, pictogramas, tipografia e suportes em todo o conjunto.",
+        "Repetir modelos e acabamentos de portas, batentes e esquadrias."
+      ],
+      "image": {
+        "src": "/cartilha/visao-diretriz-18.webp",
+        "width": 1050,
+        "height": 935,
+        "alt": "Vista axonométrica de espaços que repetem o desenho de portas, esquadrias e placas"
+      }
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "id": "audicao",
+  "title": "Audição",
+  "heading": "Sons e o conforto dos ambientes",
+  "intro": [
+    "A audição permite perceber os sons presentes no ambiente, identificar sua origem e reconhecer mudanças ao redor. Na arquitetura, essa percepção está relacionada às características acústicas dos espaços, aos materiais utilizados, à disposição dos ambientes e às atividades realizadas em cada local.",
+    "Os sons fazem parte da experiência cotidiana, mas sua intensidade, duração e repetição podem interferir no conforto. Ruídos constantes, conversas simultâneas, equipamentos e reverberações podem tornar determinados ambientes difíceis de utilizar.",
+    "Algumas pessoas neurodivergentes apresentam maior sensibilidade aos estímulos auditivos, podendo perceber determinados sons com intensidade elevada ou encontrar dificuldades em ambientes muito ruidosos. Outras podem apresentar necessidades diferentes, reforçando a importância de não considerar uma única experiência como padrão.",
+    "O desconforto sonoro também pode dificultar a comunicação, a concentração e a permanência nos espaços. Por isso, o planejamento acústico deve considerar não apenas o isolamento dos ambientes, mas também a qualidade sonora e as diferentes atividades que acontecem neles."
+  ],
+  "media": [
+    {
+      "type": "image",
+      "image": {
+        "src": "/cartilha/audicao-abertura.webp",
+        "width": 1150,
+        "height": 589,
+        "alt": "Duas pessoas conversam de um lado de uma divisória acústica e uma pessoa lê do outro, sob um painel absorvente suspenso."
+      }
+    },
+    {
+      "type": "comparison",
+      "title": "Comparativo de espaços",
+      "before": {
+        "src": "/cartilha/audicao-biblioteca-sem-tratamento.webp",
+        "width": 1500,
+        "height": 844,
+        "alt": "Biblioteca com piso rígido, caixas de som e equipamentos; ondas indicam reverberação.",
+        "label": "Reverberação excessiva",
+        "caption": "A ausência de tratamento acústico, a reverberação excessiva e a sobreposição de ruídos podem tornar os ambientes desconfortáveis. O excesso de estímulos sonoros pode dificultar a comunicação, a concentração e a realização de atividades cotidianas."
+      },
+      "after": {
+        "src": "/cartilha/audicao-biblioteca-com-tratamento.webp",
+        "width": 1500,
+        "height": 1000,
+        "alt": "Biblioteca com painéis acústicos suspensos, superfícies absorventes e salas de estudo fechadas.",
+        "label": "Conforto sonoro",
+        "caption": "Ambientes com tratamento acústico adequado, controle de ruídos e organização das atividades favorecem o conforto sonoro. A redução de sons excessivos e a possibilidade de utilizar espaços mais silenciosos contribuem para a concentração, a comunicação e a permanência."
+      }
+    }
+  ],
+  "guidelines": [
+    {
+      "title": "Controlar as fontes de ruído",
+      "description": "Priorizar o controle das fontes de ruído, identificando equipamentos, atividades e áreas que possam produzir sons excessivos.",
+      "items": [
+        "Especificar equipamentos considerando os dados de emissão sonora fornecidos pelos fabricantes.",
+        "Prever enclausuramentos acústicos para máquinas, mantendo ventilação e acesso para manutenção.",
+        "Instalar bases antivibratórias em bombas, motores e outros equipamentos que transmitam vibrações à construção.",
+        "Concentrar impressoras, trituradores e equipamentos semelhantes em salas de apoio fechadas."
+      ],
+      "image": {
+        "src": "/cartilha/audicao-diretriz-01.webp",
+        "width": 1050,
+        "height": 857,
+        "alt": "Escritório municipal com impressoras numa sala fechada. Um detalhe mostra o revestimento acústico do equipamento."
+      }
+    },
+    {
+      "title": "Separar atividades acusticamente incompatíveis",
+      "description": "Afastando, por exemplo, áreas de concentração de espaços de grande circulação ou convivência.",
+      "items": [
+        "Posicionar salas de estudo e concentração afastadas de cafés, auditórios e áreas de convivência.",
+        "Organizar pavimentos para evitar atividades de impacto sobre áreas de concentração ou descanso.",
+        "Criar antecâmaras entre ambientes com atividades sonoras muito diferentes.",
+        "Interpor depósitos, arquivos ou outros espaços de apoio entre setores silenciosos e ruidosos."
+      ],
+      "image": {
+        "src": "/cartilha/audicao-diretriz-02.webp",
+        "width": 1050,
+        "height": 777,
+        "alt": "Corte de um edifício em que salas de estudo e convivência são separadas por ambientes de apoio. Um detalhe destaca a vedação de uma porta."
+      }
+    },
+    {
+      "title": "Isolar paredes, pisos, portas e esquadrias",
+      "description": "Utilizar soluções de isolamento acústico, principalmente entre ambientes com diferentes níveis de ruído (TALU et al., 2021).",
+      "items": [
+        "Prever pisos flutuantes sobre camadas resilientes, com separação nas bordas para evitar pontes rígidas.",
+        "Prolongar as divisórias até a laje, evitando a passagem de som pelo espaço acima do forro.",
+        "Vedar encontros, passagens de instalações e perímetros de esquadrias, reduzindo caminhos de transmissão sonora.",
+        "Especificar paredes com composição adequada ao isolamento necessário, incluindo sistemas de folhas separadas e preenchimento absorvente quando apropriado."
+      ],
+      "image": {
+        "src": "/cartilha/audicao-diretriz-03.webp",
+        "width": 1050,
+        "height": 1013,
+        "alt": "Corte de dois ambientes separados por uma parede, com detalhe ampliado das camadas que ajudam a isolar o som."
+      }
+    },
+    {
+      "title": "Utilizar materiais absorventes",
+      "description": "Como forros acústicos, painéis, cortinas e superfícies adequadas, para reduzir a reverberação e controlar reflexões sonoras.",
+      "items": [
+        "Aplicar painéis absorventes em paredes selecionadas.",
+        "Prever cortinas de tecido encorpado e pregueado onde forem compatíveis com o uso e a manutenção.",
+        "Instalar forros acústicos com desempenho de absorção compatível com o ambiente.",
+        "Utilizar elementos suspensos, como ilhas e baffles acústicos."
+      ],
+      "image": {
+        "src": "/cartilha/audicao-diretriz-04.webp",
+        "width": 1050,
+        "height": 963,
+        "alt": "Sala de leitura com painéis de teto suspensos e detalhe de um revestimento poroso."
+      }
+    },
+    {
+      "title": "Evitar excesso de superfícies refletoras",
+      "description": "Principalmente em ambientes destinados à comunicação, concentração ou permanência prolongada.",
+      "items": [
+        "Utilizar mobiliário estofado nas áreas de permanência, quando compatível com higiene e durabilidade.",
+        "Tratar paredes opostas muito refletoras com painéis acústicos.",
+        "Equilibrar grandes áreas envidraçadas com superfícies absorventes em outras partes do ambiente.",
+        "Evitar revestir simultaneamente piso, paredes e teto com materiais rígidos sem tratamento complementar.",
+        "Substituir parte dos tetos rígidos por forros absorventes."
+      ],
+      "image": {
+        "src": "/cartilha/audicao-diretriz-05.webp",
+        "width": 1050,
+        "height": 842,
+        "alt": "Biblioteca com teto e paredes tratados, estantes e assentos estofados. Um detalhe destaca a composição de uma superfície."
+      }
+    },
+    {
+      "title": "Reduzir ruídos associados aos pisos",
+      "description": "Considerar o desempenho acústico dos pisos, principalmente em áreas de grande circulação, reduzindo ruídos provocados por passos, deslocamento de mobiliários e queda de objetos.",
+      "items": [
+        "Especificar revestimentos com desempenho adequado à redução do ruído de passos.",
+        "Prever mantas resilientes sob os revestimentos, utilizando sistemas compatíveis entre si.",
+        "Detalhar juntas, grelhas e tampas de inspeção para evitar peças soltas, vibrações e batidas durante a passagem.",
+        "Utilizar feltros, sapatas ou rodízios macios nos mobiliários móveis.",
+        "Instalar pisos flutuantes nas áreas em que seja necessário reduzir a transmissão de impactos para outros ambientes."
+      ],
+      "image": {
+        "src": "/cartilha/audicao-diretriz-06.webp",
+        "width": 1050,
+        "height": 747,
+        "alt": "Área de circulação ladeada por salas, com detalhes ampliados de juntas e apoios do mobiliário."
+      }
+    },
+    {
+      "title": "Controlar a reverberação",
+      "description": "Controlar a reverberação dos ambientes, especialmente em espaços amplos ou com grande quantidade de superfícies rígidas.",
+      "items": [
+        "Tratar grandes paredes paralelas para reduzir reflexões repetidas entre elas.",
+        "Prever ilhas ou baffles em ambientes amplos nos quais o teto não receba forro contínuo.",
+        "Utilizar painéis absorventes nas superfícies que concentram reflexões prejudiciais à comunicação.",
+        "Dimensionar a quantidade e a posição dos materiais a partir de estudo acústico, considerando também o mobiliário e a ocupação.",
+        "Distribuir superfícies absorventes no teto e nas paredes, conforme o volume e a finalidade do espaço."
+      ],
+      "image": {
+        "src": "/cartilha/audicao-diretriz-07.webp",
+        "width": 1050,
+        "height": 826,
+        "alt": "Biblioteca ampla com baffles suspensos sobre as mesas e detalhe das camadas de um material absorvente."
+      }
+    },
+    {
+      "title": "Proteger o interior do ruído externo",
+      "description": "Priorizar o controle das fontes de ruído, identificando equipamentos, atividades e áreas que possam produzir sons excessivos.",
+      "items": [
+        "Especificar esquadrias com desempenho acústico verificado para o conjunto completo, incluindo vidro, caixilho e vedações.",
+        "Prever renovação do ar que permita manter os fechamentos acústicos em uso, sem depender da abertura das janelas.",
+        "Detalhar a vedação entre caixilhos e alvenarias, evitando frestas."
+      ],
+      "image": {
+        "src": "/cartilha/audicao-diretriz-08.webp",
+        "width": 1050,
+        "height": 988,
+        "alt": "Fachada da biblioteca voltada para a rua, com detalhe da vedação da janela."
+      }
+    },
+    {
+      "title": "Posicionar equipamentos mecânicos estrategicamente",
+      "description": "Afastando aparelhos de ar-condicionado, bombas, máquinas e outros equipamentos ruidosos das áreas de concentração e permanência.",
+      "items": [
+        "Instalar silenciadores ou tratamentos apropriados nos trajetos de ventilação, quando necessários.",
+        "Posicionar grelhas, condensadoras e descargas de equipamentos longe de janelas e áreas externas de descanso.",
+        "Prever bases e suportes antivibratórios dimensionados para cada equipamento."
+      ],
+      "image": {
+        "src": "/cartilha/audicao-diretriz-09.webp",
+        "width": 1050,
+        "height": 929,
+        "alt": "Vista em corte de equipamentos instalados em áreas afastadas da sala de permanência."
+      }
+    },
+    {
+      "title": "Utilizar mobiliário e divisórias no controle acústico",
+      "description": "Criando zonas e reduzindo a propagação direta dos sons.",
+      "items": [
+        "Utilizar cabines ou salas fechadas para chamadas e reuniões que exijam maior contenção sonora.",
+        "Posicionar estantes e armários de modo a interromper trajetos diretos entre fontes e ouvintes.",
+        "Incorporar bancos de encosto alto e superfícies estofadas na organização das zonas coletivas.",
+        "Instalar divisórias absorventes entre postos de trabalho e áreas de conversa."
+      ],
+      "image": {
+        "src": "/cartilha/audicao-diretriz-10.webp",
+        "width": 1050,
+        "height": 878,
+        "alt": "Biblioteca com zonas de leitura separadas por mobiliário e divisórias. Um detalhe mostra o acabamento estofado."
+      }
+    },
+    {
+      "title": "Criar espaços de menor estímulo acústico",
+      "description": "Destinados à pausa, recuperação e permanência em ambientes mais silenciosos (WANG et al., 2026).",
+      "items": [
+        "Reservar salas de pausa em locais afastados das principais fontes de ruído.",
+        "Especificar ventilação e climatização de funcionamento silencioso.",
+        "Aplicar tratamento absorvente para evitar reverberação excessiva dentro desses espaços.",
+        "Prever antecâmara quando o acesso ocorrer diretamente por um ambiente muito movimentado."
+      ],
+      "image": {
+        "src": "/cartilha/audicao-diretriz-11.webp",
+        "width": 1050,
+        "height": 933,
+        "alt": "Salas de pausa com painéis absorventes, assentos e acesso separado das áreas de maior movimento."
+      }
+    },
+    {
+      "title": "Oferecer diferentes ambientes sonoros",
+      "description": "Com níveis de estímulo acústico, permitindo que o usuário escolha entre espaços mais silenciosos e áreas de maior interação.",
+      "items": [
+        "Criar salas fechadas para estudo individual e concentração.",
+        "Prever salas de trabalho em grupo separadas das áreas silenciosas.",
+        "Utilizar espaços de apoio como transição entre zonas com diferentes atividades.",
+        "Concentrar convivência e interação em setores próprios."
+      ],
+      "image": {
+        "src": "/cartilha/audicao-diretriz-12.webp",
+        "width": 1050,
+        "height": 834,
+        "alt": "Corte com espaços de leitura e de trabalho em grupo organizados em salas com níveis sonoros diferentes."
+      }
+    },
+    {
+      "title": "Reduzir sons inesperados",
+      "description": "Evitando portas que batem, equipamentos que acionam abruptamente e outros ruídos que possam ser controlados.",
+      "items": [
+        "Utilizar amortecedores em gavetas, armários e assentos retráteis.",
+        "Especificar equipamentos com acionamento gradual ou funcionamento menos abrupto, quando disponível.",
+        "Fixar e ajustar ferragens, grelhas e painéis para impedir vibrações, folgas e ruídos de peças soltas.",
+        "Instalar molas ou mecanismos de fechamento controlado nas portas.",
+        "Aplicar batentes e apoios resilientes nos pontos sujeitos a impactos."
+      ],
+      "image": {
+        "src": "/cartilha/audicao-diretriz-13.webp",
+        "width": 1050,
+        "height": 878,
+        "alt": "Porta de circulação com mecanismo de fechamento controlado destacado no alto."
+      }
+    },
+    {
+      "title": "Controlar o volume dos sistemas de som",
+      "description": "Evitando música ambiente excessivamente alta ou reprodução sonora desnecessária em áreas de permanência.",
+      "items": [
+        "Dividir o sistema de áudio em zonas com controles independentes.",
+        "Distribuir os alto-falantes para obter cobertura uniforme sem depender de volumes elevados em poucos pontos.",
+        "Orientar os alto-falantes para as áreas atendidas, reduzindo a emissão para setores vizinhos.",
+        "Prever limitadores e ajustes de nível acessíveis apenas à equipe responsável."
+      ],
+      "image": {
+        "src": "/cartilha/audicao-diretriz-14.webp",
+        "width": 1050,
+        "height": 788,
+        "alt": "Sala de espera com alto-falantes distribuídos pelo teto e controle de volume na recepção."
+      }
+    },
+    {
+      "title": "Considerar a paisagem sonora na implantação",
+      "description": "Observando trânsito, atividades vizinhas, equipamentos urbanos e outras fontes de ruído.",
+      "items": [
+        "Implantar os ambientes mais sensíveis afastados das vias e atividades ruidosas.",
+        "Posicionar áreas de serviço e apoio nas faces mais expostas ao ruído.",
+        "Orientar aberturas de salas silenciosas para fachadas menos expostas, quando possível.",
+        "Localizar acessos de carga, estacionamento e equipamentos externos longe das áreas de descanso e concentração.",
+        "Utilizar os próprios volumes do edifício para proteger pátios e áreas de permanência."
+      ],
+      "image": {
+        "src": "/cartilha/audicao-diretriz-15.webp",
+        "width": 1050,
+        "height": 866,
+        "alt": "Vista aérea de um edifício em que volumes e áreas de apoio protegem pátios e afastam espaços silenciosos da rua."
+      }
+    },
+    {
+      "title": "Associar paisagismo e soluções acústicas",
+      "description": "Utilizar vegetação e elementos externos como parte da estratégia acústica quando tecnicamente adequados, associando-os a soluções construtivas de isolamento e absorção, sem considerá-los como substitutos de sistemas acústicos específicos.",
+      "items": [
+        "Incorporar vegetação aos taludes e às barreiras como complemento paisagístico.",
+        "Aplicar revestimentos absorventes nas faces das barreiras em que isso contribuir para controlar reflexões.",
+        "Utilizar taludes de terra como parte da proteção acústica, conforme o espaço disponível e o estudo de implantação.",
+        "Prever barreiras construtivas contínuas entre fontes externas e áreas protegidas, quando adequadas ao local."
+      ],
+      "image": {
+        "src": "/cartilha/audicao-diretriz-16.webp",
+        "width": 1050,
+        "height": 907,
+        "alt": "Edifício protegido por taludes e vegetação. Um detalhe mostra a composição da barreira acústica."
+      }
+    },
+    {
+      "title": "Avaliar o desempenho conforme a finalidade de uso",
+      "description": "Avaliar o ambiente acusticamente de acordo com sua finalidade de uso, utilizando como referência os parâmetros estabelecidos pela ABNT NBR 10152:2017 (ABNT, 2017).",
+      "items": [
+        "Registrar no programa de necessidades a finalidade acústica de cada ambiente.",
+        "Definir requisitos de isolamento, ruído de instalações e tratamento interno a partir dessa finalidade.",
+        "Prever ajustes e complementações acessíveis, como troca de vedações e instalação de painéis adicionais.",
+        "Especificar sistemas com dados de desempenho acústico verificáveis.",
+        "Incluir no escopo de entrega medições acústicas e comparação com os critérios aplicáveis ao uso, tomando a referência normativa indicada como base de avaliação."
+      ],
+      "image": {
+        "src": "/cartilha/audicao-diretriz-17.webp",
+        "width": 1050,
+        "height": 933,
+        "alt": "Profissional realiza medição de som em uma biblioteca com painéis suspensos."
+      }
+    },
+    {
+      "title": "Avaliar diferentes condições de uso",
+      "description": "Avaliar a experiência sonora durante diferentes condições de uso, considerando horários, quantidade de pessoas, atividades simultâneas, funcionamento de equipamentos e variações do ambiente.",
+      "items": [
+        "Utilizar tratamentos acústicos ajustáveis, como cortinas ou painéis móveis, em ambientes de usos variados.",
+        "Registrar no plano de operação avaliações em horários e condições distintas, acompanhadas dos ajustes necessários.",
+        "Incluir testes com diferentes ocupações, atividades simultâneas e equipamentos em funcionamento."
+      ],
+      "image": {
+        "src": "/cartilha/audicao-diretriz-18.webp",
+        "width": 1050,
+        "height": 826,
+        "alt": "Profissional avalia o som em uma sala ocupada, com tratamento acústico e equipamentos em funcionamento."
+      }
+    }
+  ]
+}

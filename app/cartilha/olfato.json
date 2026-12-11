@@ -1,0 +1,309 @@
+{
+  "id": "olfato",
+  "title": "Olfato",
+  "heading": "Odores e a experiência ambiental",
+  "intro": [
+    "O olfato participa da maneira como percebemos e reconhecemos os ambientes. Os odores podem estar associados a lembranças, sensações e experiências anteriores, influenciando a forma como uma pessoa interpreta determinado espaço.",
+    "Diferentemente de outros estímulos, os cheiros nem sempre são percebidos de maneira consciente. Eles podem estar presentes no ambiente sem que sejam imediatamente identificados, mas ainda assim interferir na sensação de conforto e bem-estar.",
+    "As pessoas apresentam diferentes níveis de sensibilidade olfativa. Perfumes, produtos de limpeza, alimentos, materiais e determinadas espécies vegetais podem provocar reações distintas. Para algumas pessoas, odores intensos ou persistentes podem causar desconforto e dificultar a permanência em determinados locais.",
+    "A qualidade do ar também está relacionada à experiência olfativa. Ambientes com ventilação insuficiente, acúmulo de resíduos ou fontes de odores indesejados podem comprometer a qualidade ambiental."
+  ],
+  "media": [
+    {
+      "type": "comparison",
+      "title": "Comparativo de espaços: sala de espera",
+      "before": {
+        "src": "/cartilha/olfato-comparacao-a.webp",
+        "width": 1536,
+        "height": 864,
+        "alt": "Sala de espera com janelas pouco abertas e linhas que indicam odores de produtos e resíduos.",
+        "label": "Acúmulo de odores",
+        "caption": "A ventilação insuficiente, o acúmulo de odores e a utilização de produtos ou materiais com cheiros intensos podem gerar desconforto. Essas condições podem dificultar a permanência e a utilização dos ambientes, especialmente para pessoas com maior sensibilidade olfativa."
+      },
+      "after": {
+        "src": "/cartilha/olfato-comparacao-b.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Sala de espera com janelas basculantes e fluxo de ar indicado por setas azuis.",
+        "label": "Ventilação e controle de odores",
+        "caption": "Ambientes com boa ventilação, controle de odores e escolha adequada de materiais favorecem a qualidade do ar e o conforto olfativo. O cuidado com fontes de cheiros intensos ou persistentes também contribui para tornar os espaços mais agradáveis e acolhedores."
+      }
+    },
+    {
+      "type": "image",
+      "image": {
+        "src": "/cartilha/olfato-abertura-1.webp",
+        "width": 1200,
+        "height": 801,
+        "alt": "Pessoa percebendo um aroma, com imagem de um banco sob uma árvore associada à experiência."
+      }
+    },
+    {
+      "type": "image",
+      "image": {
+        "src": "/cartilha/olfato-abertura-2.webp",
+        "width": 1200,
+        "height": 615,
+        "alt": "Pessoa lendo perto de uma janela aberta, com setas indicando renovação do ar e circulação de odores."
+      }
+    }
+  ],
+  "guidelines": [
+    {
+      "title": "Priorizar a renovação do ar",
+      "description": "Priorizar boa renovação do ar, evitando o acúmulo de odores nos ambientes (TOLA et al., 2021).",
+      "items": [
+        "Reservar espaço e acesso para manutenção de filtros, dutos e equipamentos de ventilação.",
+        "Prever renovação mecânica com captação de ar externo nos ambientes que dependam de climatização.",
+        "Posicionar entradas de ar afastadas de resíduos, exaustões, garagens e outras fontes de odor.",
+        "Prever aberturas em fachadas distintas para favorecer a ventilação cruzada, quando as condições externas permitirem.",
+        "Incorporar aberturas altas para favorecer a saída do ar aquecido, associadas a entradas de ar."
+      ],
+      "image": {
+        "src": "/cartilha/olfato-diretriz-01.webp",
+        "width": 1100,
+        "height": 1001,
+        "alt": "Ambiente coletivo com aberturas baixas e altas para circulação e renovação de ar."
+      }
+    },
+    {
+      "title": "Ventilar sanitários, cozinhas, depósitos e áreas de resíduos",
+      "description": "Garantir ventilação adequada em sanitários, cozinhas, depósitos e áreas de resíduos, evitando que os odores sejam conduzidos para áreas de permanência.",
+      "items": [
+        "Instalar exaustão localizada em sanitários e ambientes de serviço sem ventilação natural suficiente.",
+        "Projetar entradas de ar de reposição para permitir o funcionamento adequado da exaustão.",
+        "Posicionar as descargas de exaustão afastadas de janelas, entradas e tomadas de ar externo.",
+        "Prever coifas sobre equipamentos de cocção, com descarga para o exterior."
+      ],
+      "image": {
+        "src": "/cartilha/olfato-diretriz-02.webp",
+        "width": 1100,
+        "height": 926,
+        "alt": "Corte arquitetônico com exaustão localizada para sanitários e cozinha."
+      }
+    },
+    {
+      "title": "Separar ambientes com fontes intensas de odor",
+      "description": "Separar espacialmente ambientes com fontes intensas de odor, sempre que possível.",
+      "items": [
+        "Localizar cozinhas, depósitos de resíduos e oficinas em setores de serviço definidos.",
+        "Evitar aberturas diretas desses ambientes para salas de espera, estudo e atendimento.",
+        "Utilizar fechamentos completos e portas com vedação nos limites dos ambientes.",
+        "Criar acessos de serviço independentes para transporte de alimentos, resíduos e produtos."
+      ],
+      "image": {
+        "src": "/cartilha/olfato-diretriz-03.webp",
+        "width": 1100,
+        "height": 809,
+        "alt": "Corte de edifício com setores de serviço isolados das salas de permanência."
+      }
+    },
+    {
+      "title": "Controlar a umidade e prevenir infiltrações",
+      "description": "Controlar a umidade e prevenir infiltrações, reduzindo a possibilidade de formação de mofo e odores persistentes.",
+      "items": [
+        "Detalhar a impermeabilização de coberturas, áreas molhadas, jardineiras e elementos em contato com o solo.",
+        "Projetar caimentos, ralos e drenagens que evitem água acumulada.",
+        "Prever ventilação e, quando necessário, desumidificação para controlar a umidade e a condensação internas.",
+        "Prever calhas, condutores e extravasores com acesso para inspeção e limpeza."
+      ],
+      "image": {
+        "src": "/cartilha/olfato-diretriz-04.webp",
+        "width": 1100,
+        "height": 804,
+        "alt": "Sala com jardim externo e detalhe de drenagem que evita umidade nos fechamentos."
+      }
+    },
+    {
+      "title": "Evitar o excesso de aromatizadores, sprays e difusores",
+      "description": "Evitar o uso excessivo de aromatizadores, sprays e difusores em ambientes públicos de uso coletivo.",
+      "items": [
+        "Especificar dispensadores de sabonete sem liberação automática de perfume no ambiente.",
+        "Evitar a instalação de difusores de fragrância conectados ao sistema central de climatização.",
+        "Utilizar lixeiras com tampa e superfícies laváveis, reduzindo a necessidade de mascarar odores.",
+        "Prever armários fechados e adequadamente ventilados para armazenar produtos perfumados."
+      ],
+      "image": {
+        "src": "/cartilha/olfato-diretriz-05.webp",
+        "width": 1100,
+        "height": 653,
+        "alt": "Área de espera com uma lixeira com tampa e espaço ventilado."
+      }
+    },
+    {
+      "title": "Eliminar a fonte do odor",
+      "description": "Priorizar a eliminação da fonte do odor, em vez de tentar encobri-la com outra fragrância.",
+      "items": [
+        "Prever ralos e aparelhos sanitários com desconectores adequados, impedindo a passagem de gases da rede de esgoto.",
+        "Instalar pontos de inspeção acessíveis para identificar vazamentos e obstruções.",
+        "Utilizar recipientes de resíduos fechados, removíveis e fáceis de higienizar.",
+        "Prever acesso para limpeza de bandejas de condensado, drenos e componentes dos sistemas de climatização."
+      ],
+      "image": {
+        "src": "/cartilha/olfato-diretriz-06.webp",
+        "width": 1100,
+        "height": 1035,
+        "alt": "Ambientes de apoio com recipientes fechados e exaustão junto às fontes de odor."
+      }
+    },
+    {
+      "title": "Utilizar produtos de limpeza de odor discreto",
+      "description": "Utilizar produtos de limpeza com odor discreto, principalmente em ambientes destinados à permanência prolongada.",
+      "items": [
+        "Especificar revestimentos compatíveis com produtos de limpeza sem fragrância ou de odor discreto.",
+        "Evitar materiais que exijam ceras, solventes ou tratamentos frequentes de odor intenso.",
+        "Prever depósito de material de limpeza separado das áreas de permanência."
+      ],
+      "image": {
+        "src": "/cartilha/olfato-diretriz-07.webp",
+        "width": 1052,
+        "height": 706,
+        "alt": "Ambiente coletivo com profissional de limpeza usando um carrinho de materiais."
+      }
+    },
+    {
+      "title": "Permitir controle e escolha sobre as fragrâncias",
+      "description": "Quando houver utilização de fragrâncias, permitir seu controle ou restringi-las a áreas específicas, evitando que o estímulo seja imposto a todos os usuários.",
+      "items": [
+        "Utilizar recipientes com tampa ou dispositivos acionados individualmente em estações sensoriais.",
+        "Criar percursos alternativos que permitam evitar essas áreas.",
+        "Projetar ventilação que evite conduzir os aromas dessas áreas para outros setores.",
+        "Concentrar atividades aromáticas em ambientes específicos, separados das circulações obrigatórias."
+      ],
+      "image": {
+        "src": "/cartilha/olfato-diretriz-08.webp",
+        "width": 1100,
+        "height": 878,
+        "alt": "Circulação que oferece acesso opcional a um jardim sensorial com aromas."
+      }
+    },
+    {
+      "title": "Escolher plantas considerando seus aromas",
+      "description": "Evitando espécies excessivamente perfumadas em locais de permanência obrigatória (TOLA et al., 2021).",
+      "items": [
+        "Identificar no projeto paisagístico a intensidade e os períodos de emissão de aroma das espécies.",
+        "Considerar a quantidade de plantas e a concentração de espécies aromáticas em cada canteiro.",
+        "Prever acesso para retirar flores, frutos e folhas em decomposição que possam gerar odores.",
+        "Afastar espécies muito perfumadas das janelas e tomadas de ar."
+      ],
+      "image": {
+        "src": "/cartilha/olfato-diretriz-09.webp",
+        "width": 1100,
+        "height": 885,
+        "alt": "Pátio ajardinado com espécies distribuídas em canteiros e afastadas das janelas."
+      }
+    },
+    {
+      "title": "Priorizar folhagens de baixo odor em interiores",
+      "description": "Quando a vegetação for utilizada principalmente como elemento visual e ambiental.",
+      "items": [
+        "Especificar espécies de folhagem com baixa emissão de aroma nas condições de uso previstas.",
+        "Evitar excesso de irrigação, com controle manual ou automatizado adequado às espécies.",
+        "Utilizar vasos e jardineiras com drenagem adequada, evitando água estagnada.",
+        "Prever substratos compatíveis com ambientes internos, sem necessidade de adubação de odor intenso.",
+        "Posicionar os vasos em locais acessíveis à manutenção e à retirada de material vegetal."
+      ],
+      "image": {
+        "src": "/cartilha/olfato-diretriz-10.webp",
+        "width": 1100,
+        "height": 835,
+        "alt": "Átrio com vegetação de folhagem no interior e iluminação natural."
+      }
+    },
+    {
+      "title": "Localizar plantas aromáticas em áreas opcionais",
+      "description": "Utilizar plantas aromáticas de maneira localizada e opcional, principalmente em jardins sensoriais ou áreas externas destinadas à exploração.",
+      "items": [
+        "Implantar os canteiros aromáticos em desvios opcionais do percurso principal.",
+        "Utilizar canteiros elevados que permitam aproximação e exploração voluntária.",
+        "Distribuir as espécies em grupos definidos, evitando concentrar todos os aromas no mesmo ponto.",
+        "Criar jardins sensoriais em áreas externas com acesso específico."
+      ],
+      "image": {
+        "src": "/cartilha/olfato-diretriz-11.webp",
+        "width": 1100,
+        "height": 804,
+        "alt": "Jardim sensorial junto a um desvio opcional do percurso principal."
+      }
+    },
+    {
+      "title": "Evitar fumaça e odores de combustão nas entradas",
+      "description": "Evitar fontes de fumaça e odores provenientes de combustão próximas às entradas e áreas de permanência.",
+      "items": [
+        "Afastar áreas de carga, descarga e parada de veículos das entradas e esperas.",
+        "Posicionar geradores e suas descargas longe das aberturas e tomadas de ar.",
+        "Prever exaustão adequada para garagens e ambientes com equipamentos de combustão.",
+        "Separar áreas externas de fumantes dos acessos e espaços de permanência, quando previstas."
+      ],
+      "image": {
+        "src": "/cartilha/olfato-diretriz-12.webp",
+        "width": 1100,
+        "height": 737,
+        "alt": "Entrada pública com sinalização antitabagismo e acesso de serviço separado."
+      }
+    },
+    {
+      "title": "Localizar resíduos em áreas afastadas e ventiladas",
+      "description": "Localizar depósitos de resíduos em áreas ventiladas e afastadas de espaços de permanência, reduzindo a propagação de odores.",
+      "items": [
+        "Implantar depósitos de resíduos junto ao acesso de serviço, separados do acesso público.",
+        "Utilizar fechamentos e portas que reduzam a passagem de odores para áreas vizinhas.",
+        "Dimensionar o espaço para recipientes fechados e retirada dos resíduos sem atravessar áreas de permanência.",
+        "Prever ventilação direta para o exterior ou exaustão dedicada."
+      ],
+      "image": {
+        "src": "/cartilha/olfato-diretriz-13.webp",
+        "width": 1100,
+        "height": 909,
+        "alt": "Edifício com depósito de resíduos afastado das áreas públicas e com exaustão."
+      }
+    },
+    {
+      "title": "Considerar ventos e fluxos de ar na implantação",
+      "description": "Considerar a direção dos ventos e dos fluxos de ar na implantação, evitando conduzir odores de áreas de serviço para espaços de uso coletivo.",
+      "items": [
+        "Utilizar o estudo dos ventos para posicionar áreas de serviço em relação aos espaços coletivos.",
+        "Orientar as descargas de exaustão para evitar o retorno do ar ao edifício.",
+        "Evitar pátios confinados que concentrem descargas de cozinhas, sanitários ou resíduos.",
+        "Organizar volumes, aberturas e acessos para reduzir a condução de odores às áreas de permanência."
+      ],
+      "image": {
+        "src": "/cartilha/olfato-diretriz-14.webp",
+        "width": 1100,
+        "height": 782,
+        "alt": "Implantação do edifício com setas representando a direção dos ventos e dos fluxos de ar."
+      }
+    },
+    {
+      "title": "Prever áreas de menor estímulo olfativo",
+      "description": "Prever áreas de menor estímulo olfativo, especialmente em ambientes que possam receber usuários com diferentes níveis de sensibilidade sensorial.",
+      "items": [
+        "Criar salas ou nichos de pausa afastados de alimentação, sanitários e áreas de serviço.",
+        "Prever renovação do ar sem captar o retorno de ambientes com fontes intensas de odor.",
+        "Evitar plantas aromáticas, difusores e armazenamento de produtos nesses espaços.",
+        "Utilizar fechamentos e, quando necessário, antecâmaras para reduzir a entrada de odores dos ambientes vizinhos."
+      ],
+      "image": {
+        "src": "/cartilha/olfato-diretriz-15.webp",
+        "width": 1100,
+        "height": 922,
+        "alt": "Nicho de pausa com porta e renovação de ar junto a uma área de circulação."
+      }
+    },
+    {
+      "title": "Avaliar odores em diferentes condições de uso",
+      "description": "Considerando horários, temperatura, ventilação, quantidade de pessoas e atividades realizadas.",
+      "items": [
+        "Disponibilizar pontos de inspeção em drenos, depósitos, dutos e outras possíveis fontes de odor.",
+        "Instalar pontos de monitoramento de temperatura e umidade nos ambientes mais suscetíveis.",
+        "Testar o funcionamento conjunto das áreas de serviço e dos espaços coletivos antes da entrega e periodicamente"
+      ],
+      "image": {
+        "src": "/cartilha/olfato-diretriz-16.webp",
+        "width": 1100,
+        "height": 861,
+        "alt": "Ambiente coletivo com detalhe de equipamento para monitorar condições de uso."
+      }
+    }
+  ]
+}

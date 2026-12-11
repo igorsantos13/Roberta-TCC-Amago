@@ -1,0 +1,316 @@
+{
+  "id": "tato",
+  "title": "Tato",
+  "heading": "O corpo e o contato com o ambiente",
+  "intro": [
+    "A percepção tátil está relacionada ao contato do corpo com o espaço. Por meio da pele e de outras informações sensoriais, percebemos características como textura, temperatura, pressão e consistência das superfícies.",
+    "Na arquitetura, essa experiência acontece continuamente: ao caminhar sobre um piso, tocar em uma maçaneta, utilizar um corrimão, sentar em um mobiliário ou entrar em contato com diferentes materiais. Dessa forma, as superfícies e os elementos construtivos também participam da percepção e do conforto dos ambientes (PALLASMAA, 2011).",
+    "As pessoas podem apresentar diferentes níveis de sensibilidade tátil. Algumas podem sentir desconforto diante de determinadas texturas, temperaturas ou contatos, enquanto outras podem buscar estímulos específicos. Essas respostas variam entre indivíduos e situações.",
+    "Além da sensação de contato, as características físicas dos materiais influenciam a segurança, a acessibilidade e a possibilidade de utilização dos espaços."
+  ],
+  "media": [
+    {
+      "type": "comparison",
+      "title": "Comparativo de espaços: pátio cívico",
+      "before": {
+        "src": "/cartilha/tato-comparacao-a.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Pátio cívico com banco de pedra áspera, corrimão metálico e superfícies expostas ao sol.",
+        "label": "Superfícies ásperas e expostas",
+        "caption": "Superfícies desconfortáveis, materiais com temperaturas inadequadas e texturas excessivamente ásperas ou irregulares podem dificultar o contato e a utilização dos elementos. A ausência de atenção às características dos materiais também pode comprometer o conforto e a segurança."
+      },
+      "after": {
+        "src": "/cartilha/tato-comparacao-b.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Pátio cívico com banco de madeira, corrimão arredondado e área de estar sombreada.",
+        "label": "Conforto tátil e sombra",
+        "caption": "A escolha adequada de materiais, texturas e superfícies contribui para o conforto durante a utilização dos espaços. Pisos seguros, materiais agradáveis ao contato e elementos bem dimensionados favorecem a circulação, a interação e a permanência dos usuários."
+      }
+    },
+    {
+      "type": "image",
+      "image": {
+        "src": "/cartilha/tato-abertura-1.webp",
+        "width": 1076,
+        "height": 717,
+        "alt": "Mãos tocando amostras de madeira, tecido e pedra e o braço de uma cadeira."
+      }
+    },
+    {
+      "type": "image",
+      "image": {
+        "src": "/cartilha/tato-abertura-2.webp",
+        "width": 1200,
+        "height": 800,
+        "alt": "Pessoa percorrendo um caminho e tocando o corrimão de madeira ao lado de um banco."
+      }
+    }
+  ],
+  "guidelines": [
+    {
+      "title": "Superfícies confortáveis",
+      "description": "Nas áreas de contato frequente com mãos, braços, pés e corpo.",
+      "items": [
+        "Utilizar madeira bem lixada e selada em apoios de mãos e braços.",
+        "Aplicar revestimentos de piso com textura fina e uniforme, adequados à circulação prevista.",
+        "Detalhar juntas, parafusos e fixações sem saliências nas superfícies de contato corporal.",
+        "Prever assentos e encostos com estofamento de textura suave, compatível com a limpeza exigida pelo ambiente.",
+        "Bancadas e mesas com bordas arredondadas nas áreas de apoio dos braços."
+      ],
+      "image": {
+        "src": "/cartilha/tato-diretriz-01.webp",
+        "width": 1100,
+        "height": 1019,
+        "alt": "Sala de leitura com mesas e apoios de madeira lisa com bordas arredondadas."
+      }
+    },
+    {
+      "title": "Evitar materiais ásperos ou agressivos",
+      "description": "Em locais onde o contato corporal seja frequente.",
+      "items": [
+        "Evitar chapisco, pedras pontiagudas e agregados nas paredes.",
+        "Reservar revestimentos de relevo acentuado para locais afastados dos apoios e contatos frequentes.",
+        "Utilizar metais com bordas rebatidas ou arredondadas, sem rebarbas e soldas expostas ao toque.",
+        "Revestir pilares e quinas junto às circulações com superfícies lisas e bordas suavizadas."
+      ],
+      "image": {
+        "src": "/cartilha/tato-diretriz-02.webp",
+        "width": 1100,
+        "height": 806,
+        "alt": "Área de espera com assentos e apoios lisos e de bordas arredondadas."
+      }
+    },
+    {
+      "title": "Considerar a temperatura dos materiais",
+      "description": "Principalmente em corrimãos, bancos, puxadores e outras superfícies de contato direto.",
+      "items": [
+        "Utilizar madeira ou outros materiais de menor condutividade térmica nas superfícies de apoio, quando adequados ao uso.",
+        "Posicionar locais de descanço afastados de equipamentos, tubulações e saídas de ar quente.",
+        "Evitar puxadores e apoios metálicos diretamente expostos ao sol.",
+        "Especificar cores claras em superfícies externas de contato para reduzir o aquecimento solar.",
+        "Prever coberturas, brises ou sombreamento sobre bancos e corrimãos externos."
+      ],
+      "image": {
+        "src": "/cartilha/tato-diretriz-03.webp",
+        "width": 1100,
+        "height": 878,
+        "alt": "Pátio sombreado com bancos de madeira e um detalhe do material próximo à mão."
+      }
+    },
+    {
+      "title": "Evitar mudanças táteis desnecessárias nos percursos",
+      "description": "Principalmente quando não possuem uma função clara.",
+      "items": [
+        "Manter o mesmo revestimento de piso ao longo de trechos contínuos de circulação.",
+        "Executar encontros entre materiais no mesmo nível, sem ressaltos.",
+        "Evitar faixas decorativas de piso com texturas muito diferentes, quando não tiverem função de orientação.",
+        "Padronizar o acabamento dos corrimãos ao longo de cada percurso."
+      ],
+      "image": {
+        "src": "/cartilha/tato-diretriz-04.webp",
+        "width": 1100,
+        "height": 846,
+        "alt": "Circulação interna com piso regular e corrimão contínuo de madeira."
+      }
+    },
+    {
+      "title": "Utilizar texturas com função de identificação",
+      "description": "Quando a diferenciação puder contribuir para a identificação de ambientes ou setores.",
+      "items": [
+        "Diferenciar o acabamento dos puxadores de ambientes específicos, mantendo um padrão compreensível.",
+        "Projetar sinalização tátil de piso com função de orientação e alerta, diferenciada dos revestimentos decorativos.",
+        "Utilizar mudanças de revestimento alinhadas aos acessos dos setores, sem criar desníveis.",
+        "Prever placas com caracteres e símbolos em relevo junto às portas.",
+        "Aplicar um painel de textura reconhecível junto à entrada de determinado setor."
+      ],
+      "image": {
+        "src": "/cartilha/tato-diretriz-05.webp",
+        "width": 1100,
+        "height": 863,
+        "alt": "Entrada de um ambiente com painéis de textura distinta e detalhe da superfície ao toque."
+      }
+    },
+    {
+      "title": "Relacionar materiais à organização espacial",
+      "description": "Permitindo que as mudanças sejam compreendidas como referências e não como estímulos aleatórios.",
+      "items": [
+        "Concentrar mudanças de revestimento nos limites entre ambientes ou setores.",
+        "Repetir o mesmo acabamento de portas e apoios em ambientes com funções semelhantes.",
+        "Criar elementos de transição que apresentem os materiais dos dois setores vizinhos.",
+        "Definir uma família de materiais para cada setor e repeti-la dentro desse conjunto."
+      ],
+      "image": {
+        "src": "/cartilha/tato-diretriz-06.webp",
+        "width": 1100,
+        "height": 971,
+        "alt": "Área de circulação em que madeira e verde identificam setores de uso diferente."
+      }
+    },
+    {
+      "title": "Priorizar pisos regulares e seguros",
+      "description": "Evitando irregularidades que possam dificultar a circulação ou causar desconforto durante o deslocamento.",
+      "items": [
+        "Especificar pisos firmes, estáveis e adequados às condições de uso seco ou molhado.",
+        "Detalhar o assentamento para evitar diferenças de altura entre peças.",
+        "Instalar tampas de inspeção e grelhas niveladas e firmemente fixadas.",
+        "Resolver mudanças de nível com rampas ou outros elementos de circulação previstos no projeto, evitando ressaltos isolados.",
+        "Utilizar juntas compatíveis com o revestimento, evitando frestas largas ou profundas."
+      ],
+      "image": {
+        "src": "/cartilha/tato-diretriz-07.webp",
+        "width": 1100,
+        "height": 888,
+        "alt": "Entrada pública com rampa e piso regular com juntas discretas."
+      }
+    },
+    {
+      "title": "Projetar corrimãos e barras de fácil compreensão",
+      "description": "Com características adequadas ao contato, considerando formato, acabamento, temperatura e facilidade de preensão.",
+      "items": [
+        "Especificar seções que permitam envolver o apoio com a mão, sem arestas agressivas.",
+        "Detalhar suportes e fixações sem interromper desnecessariamente o deslizamento da mão.",
+        "Prever extremidades retornadas e fixação resistente, com material adequado à exposição e à higienização.",
+        "Garantir afastamento entre o apoio e a parede para acomodar os dedos."
+      ],
+      "image": {
+        "src": "/cartilha/tato-diretriz-08.webp",
+        "width": 1100,
+        "height": 759,
+        "alt": "Corrimão que a mão pode envolver, com ampliação do perfil do apoio e do suporte."
+      }
+    },
+    {
+      "title": "Evitar acabamentos pegajosos ou desconfortáveis",
+      "description": "Em elementos de uso frequente.",
+      "items": [
+        "Evitar pinturas emborrachadas que apresentem tendência a degradar e ficar pegajosas.",
+        "Detalhar juntas e colagens para que adesivos e selantes não fiquem expostos nas áreas de toque.",
+        "Utilizar seladores e vernizes compatíveis com o material e com os produtos de limpeza previstos.",
+        "Selecionar acabamentos resistentes ao suor, à umidade e ao contato frequente.",
+        "Especificar revestimentos de toque seco em puxadores, apoios e tampos."
+      ],
+      "image": {
+        "src": "/cartilha/tato-diretriz-09.webp",
+        "width": 1100,
+        "height": 733,
+        "alt": "Recepção com detalhe do tampo e de acabamentos de toque seco."
+      }
+    },
+    {
+      "title": "Considerar a textura dos mobiliários",
+      "description": "Principalmente em bancos, cadeiras, apoios e superfícies utilizadas durante longos períodos.",
+      "items": [
+        "Evitar costuras grossas e junções salientes nas áreas de apoio do corpo.",
+        "Utilizar tampos de textura discreta nas mesas destinadas à permanência prolongada.",
+        "Evitar assentos com perfurações, ranhuras ou intervalos que produzam pressão desconfortável sobre o corpo.",
+        "Especificar braços de cadeiras e bancos com superfícies suaves e bordas arredondadas.",
+        "Escolher tecidos de trama fina, sem relevos agressivos, para assentos e encostos."
+      ],
+      "image": {
+        "src": "/cartilha/tato-diretriz-10.webp",
+        "width": 1100,
+        "height": 829,
+        "alt": "Área de espera com poltronas de trama suave e detalhe do apoio arredondado."
+      }
+    },
+    {
+      "title": "Facilitar a identificação pelo toque",
+      "description": "Utilizar materiais que permitam fácil identificação pelo toque quando isso possuir uma função de orientação ou reconhecimento.",
+      "items": [
+        "Posicionar os elementos táteis em locais consistentes e alcançáveis, sem obstáculos à aproximação.",
+        "Prever comandos com diferenciação física perceptível, como botões em relevo.",
+        "Incorporar identificação tátil nos corrimãos, onde contribuir para reconhecer pavimentos ou destinos.",
+        "Utilizar símbolos táteis simples para identificar ambientes e equipamentos.",
+        "Instalar placas com números, textos em relevo e Braille nos locais apropriados."
+      ],
+      "image": {
+        "src": "/cartilha/tato-diretriz-11.webp",
+        "width": 1100,
+        "height": 951,
+        "alt": "Entrada de elevador com placa em relevo e detalhe dos caracteres táteis."
+      }
+    },
+    {
+      "title": "Criar referências táteis estratégicas",
+      "description": "Principalmente em ambientes extensos ou com percursos semelhantes.",
+      "items": [
+        "Prever identificação tátil nos acessos às escadas e aos elevadores.",
+        "Utilizar placas táteis antes ou junto aos pontos de decisão do percurso.",
+        "Instalar mapas táteis nas entradas e áreas de distribuição de edifícios extensos.",
+        "Incorporar referências reconhecíveis nos apoios próximos às entradas dos setores."
+      ],
+      "image": {
+        "src": "/cartilha/tato-diretriz-12.webp",
+        "width": 1100,
+        "height": 853,
+        "alt": "Corredor com mapa tátil, corrimão e detalhe das marcas de referência."
+      }
+    },
+    {
+      "title": "Evitar excesso de materiais e texturas",
+      "description": "Em um mesmo ambiente, priorizando uma composição compreensível.",
+      "items": [
+        "Limitar a quantidade de revestimentos diferentes em cada ambiente.",
+        "Utilizar superfícies contínuas nas paredes e pisos das circulações.",
+        "Evitar paginações que alternem repetidamente materiais de sensações muito diferentes.",
+        "Padronizar os acabamentos de mobiliários, puxadores e apoios de um mesmo conjunto.",
+        "Concentrar texturas de destaque em pontos com função definida."
+      ],
+      "image": {
+        "src": "/cartilha/tato-diretriz-13.webp",
+        "width": 1100,
+        "height": 906,
+        "alt": "Sala de espera com poucas texturas diferentes e mobiliário de revestimento contínuo."
+      }
+    },
+    {
+      "title": "Considerar o tato durante o deslocamento",
+      "description": "Observando o contato entre pés, mãos e corpo e os elementos presentes no percurso.",
+      "items": [
+        "Recuar mobiliários e equipamentos para impedir contatos involuntários durante a passagem.",
+        "Detalhar soleiras, juntas e encontros de revestimento para permitir deslocamento sem impactos e ressaltos.",
+        "Proteger ou arredondar quinas próximas às áreas de circulação."
+      ],
+      "image": {
+        "src": "/cartilha/tato-diretriz-14.webp",
+        "width": 1100,
+        "height": 974,
+        "alt": "Pessoa em circulação apoiando a mão no corrimão, com detalhe do contato com o piso."
+      }
+    },
+    {
+      "title": "Prever áreas com poucos estímulos táteis",
+      "description": "Especialmente em ambientes que também apresentem grande quantidade de estímulos visuais ou sonoros.",
+      "items": [
+        "Criar pequenas salas ou nichos de pausa com poucas variações de revestimento.",
+        "Utilizar pisos contínuos e paredes de textura discreta nesses espaços.",
+        "Evitar relevos decorativos e acessórios salientes nas superfícies próximas ao corpo.",
+        "Disponibilizar opções de assento com e sem estofamento, permitindo escolher o tipo de contato."
+      ],
+      "image": {
+        "src": "/cartilha/tato-diretriz-15.webp",
+        "width": 1100,
+        "height": 818,
+        "alt": "Nicho de pausa com revestimentos discretos e poltrona de estofamento suave."
+      }
+    },
+    {
+      "title": "Considerar manutenção e desgaste",
+      "description": "Escolher revestimentos levando em consideração manutenção e desgaste, evitando que alterações causadas pelo uso modifiquem excessivamente a experiência do material.",
+      "items": [
+        "Especificar materiais resistentes à intensidade de uso e aos procedimentos de limpeza previstos.",
+        "Prever acesso para manutenção de fixações e componentes sem danificar os acabamentos.",
+        "Evitar revestimentos cuja película superficial se solte facilmente e altere a sensação ao toque",
+        "Utilizar peças substituíveis em bancos, apoios e áreas sujeitas a desgaste localizado."
+      ],
+      "image": {
+        "src": "/cartilha/tato-diretriz-16.webp",
+        "width": 1100,
+        "height": 846,
+        "alt": "Banco de madeira em área de circulação, com detalhe das peças de fixação acessíveis."
+      }
+    }
+  ]
+}

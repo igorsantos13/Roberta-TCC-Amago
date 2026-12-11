@@ -1,0 +1,277 @@
+{
+  "id": "orientacao",
+  "title": "Orientação",
+  "heading": "Compreender, reconhecer e percorrer os espaços",
+  "intro": [
+    "A orientação espacial está relacionada à capacidade de compreender a organização do ambiente, reconhecer referências e identificar caminhos. Ela permite que as pessoas entendam onde estão, para onde podem ir e como chegar a determinado destino.",
+    "Essa compreensão acontece por meio de diferentes informações, como a organização dos ambientes, a disposição dos elementos, a sinalização, as referências visuais e a familiaridade com o local.",
+    "Quando os espaços apresentam percursos confusos, mudanças inesperadas ou pouca identificação dos ambientes, a circulação pode se tornar mais difícil. Para algumas pessoas neurodivergentes, a previsibilidade e a clareza espacial podem ser especialmente importantes para compreender o ambiente e realizar deslocamentos com maior segurança.",
+    "A organização dos espaços também influencia a autonomia. Ambientes compreensíveis permitem que os usuários identifiquem seus destinos e realizem atividades sem depender constantemente de outras pessoas.",
+    "Nesse sentido, o Desenho Universal contribui para pensar espaços que possam ser utilizados pelo maior número possível de pessoas, considerando diferentes capacidades, experiências e formas de interação (STEINFELD; MAISEL, 2012).",
+    "A arquiteta Magda Mostafa também contribui para essa discussão ao apresentar princípios de organização espacial voltados às necessidades de pessoas autistas, incluindo o sequenciamento dos ambientes, a clareza dos percursos e a organização dos estímulos (MOSTAFA, 2014)."
+  ],
+  "media": [
+    {
+      "type": "image",
+      "image": {
+        "src": "/cartilha/orientacao-abertura.webp",
+        "width": 1200,
+        "height": 400,
+        "alt": "Pessoa consulta um mapa e segue referências no caminho: uma árvore, uma escada e a entrada da biblioteca."
+      }
+    },
+    {
+      "type": "comparison",
+      "title": "Comparativo de espaços",
+      "before": {
+        "src": "/cartilha/orientacao-percurso-confuso.webp",
+        "width": 1500,
+        "height": 844,
+        "alt": "Hall com corredores semelhantes, entradas pouco distintas e muitas placas reunidas no mesmo ponto.",
+        "label": "Percurso confuso",
+        "caption": "Percursos confusos, ausência de referências e sinalização pouco compreensível podem dificultar a localização e o deslocamento. Essas condições podem gerar insegurança, aumentar a dependência de outras pessoas e tornar a utilização dos ambientes mais complexa."
+      },
+      "after": {
+        "src": "/cartilha/orientacao-percurso-claro.webp",
+        "width": 1500,
+        "height": 769,
+        "alt": "Centro cultural com recepção visível e sinalização por símbolos e linhas no piso.",
+        "label": "Orientação clara",
+        "caption": "Ambientes com percursos claros, sinalização compreensível e organização espacial coerente facilitam o reconhecimento dos espaços e a identificação dos destinos. Essas características favorecem a autonomia, a segurança e a circulação dos usuários."
+      }
+    }
+  ],
+  "guidelines": [
+    {
+      "title": "Criar uma hierarquia espacial clara",
+      "description": "Diferenciando espaços principais, secundários, circulações e áreas de apoio.",
+      "items": [
+        "Diferenciar o hall principal por dimensões, altura do teto ou configuração próprias.",
+        "Criar um eixo de circulação principal reconhecível, conectando entrada, recepção e distribuição.",
+        "Utilizar um tratamento contínuo de piso ou forro para identificar as circulações principais.",
+        "Destacar entradas de setores principais com pórticos, molduras ou mudanças controladas de material.",
+        "Recuar os acessos de depósitos e áreas técnicas em relação aos espaços de maior destaque."
+      ],
+      "image": {
+        "src": "/cartilha/orientacao-diretriz-01.webp",
+        "width": 1050,
+        "height": 829,
+        "alt": "Hall de pé-direito alto com recepção visível e acessos laterais em segundo plano."
+      }
+    },
+    {
+      "title": "Tornar os principais destinos identificáveis",
+      "description": "Evitando que recepções, sanitários, escadas, elevadores e saídas fiquem escondidos ou pouco perceptíveis.",
+      "items": [
+        "Prever iluminação que destaque os acessos sem produzir ofuscamento ou competir com a sinalização.",
+        "Implantar escadas de uso cotidiano próximas às áreas de distribuição, evitando acessos escondidos.",
+        "Destacar portas de sanitários e acessos aos elevadores com identificação visível.",
+        "Utilizar contraste entre portas, batentes e paredes nos destinos importantes.",
+        "Posicionar a recepção no campo de visão de quem entra no edifício."
+      ],
+      "image": {
+        "src": "/cartilha/orientacao-diretriz-02.webp",
+        "width": 1050,
+        "height": 747,
+        "alt": "Recepção, escada e acessos visíveis a partir da entrada de um centro cultural."
+      }
+    },
+    {
+      "title": "Criar percursos visualmente compreensíveis",
+      "description": "Permitindo que o usuário consiga perceber a continuidade do caminho.",
+      "items": [
+        "Alinhar corredores e aberturas para permitir enxergar a continuação do caminho.",
+        "Posicionar acessos de maneira que não pareçam interromper a circulação principal.",
+        "Criar visadas nas mudanças de direção, por meio de aberturas ou tratamento das esquinas.",
+        "Utilizar iluminação contínua ou repetida para acompanhar o sentido do deslocamento."
+      ],
+      "image": {
+        "src": "/cartilha/orientacao-diretriz-03.webp",
+        "width": 1050,
+        "height": 746,
+        "alt": "Corredor com continuidade visual, placas suspensas e aberturas alinhadas."
+      }
+    },
+    {
+      "title": "Evitar circulações excessivamente complexas",
+      "description": "Principalmente quando houver muitas bifurcações ou mudanças de direção sem referências claras.",
+      "items": [
+        "Organizar os ambientes em torno de poucos eixos principais.",
+        "Agrupar ambientes de funções semelhantes em setores próximos.",
+        "Criar halls de distribuição reconhecíveis nos encontros de corredores.",
+        "Reduzir bifurcações sucessivas na distribuição das salas.",
+        "Diferenciar os finais dos percursos com janelas, pátios ou elementos arquitetônicos, evitando corredores visualmente idênticos."
+      ],
+      "image": {
+        "src": "/cartilha/orientacao-diretriz-04.webp",
+        "width": 1050,
+        "height": 783,
+        "alt": "Corte de um edifício com distribuição dos setores a partir de um eixo principal e indicação ao lado das escadas."
+      }
+    },
+    {
+      "title": "Informar antes dos pontos de decisão",
+      "description": "Posicionar informações antes dos pontos de decisão, permitindo que o usuário compreenda o caminho antes de precisar escolher uma direção.",
+      "items": [
+        "Posicionar placas direcionais no trecho de aproximação das bifurcações.",
+        "Instalar identificação dos pavimentos antes da saída dos elevadores e das escadas.",
+        "Repetir a indicação após a mudança de direção para confirmar a escolha realizada.",
+        "Prever sinalização visível antes de portas que conduzem a setores distintos."
+      ],
+      "image": {
+        "src": "/cartilha/orientacao-diretriz-05.webp",
+        "width": 1050,
+        "height": 745,
+        "alt": "Placa suspensa orienta a escolha de direção antes de uma bifurcação."
+      }
+    },
+    {
+      "title": "Manter nomes e símbolos consistentes",
+      "description": "Manter a nomenclatura dos ambientes consistente, evitando utilizar diferentes nomes para identificar o mesmo destino.",
+      "items": [
+        "Definir uma relação única de nomes e códigos para os ambientes no projeto.",
+        "Compatibilizar a nomenclatura dos projetos arquitetônico, de interiores e de sinalização.",
+        "Especificar placas substituíveis para atualizar os nomes e símbolos sem improvisações.",
+        "Utilizar os mesmos nomes em mapas, placas direcionais e identificações de portas."
+      ],
+      "image": {
+        "src": "/cartilha/orientacao-diretriz-06.webp",
+        "width": 1050,
+        "height": 667,
+        "alt": "Corredor com diretório de destinos e placas que repetem os nomes dos ambientes."
+      }
+    },
+    {
+      "title": "Combinar formas de comunicação",
+      "description": "Associar diferentes formas de comunicação, combinando textos, símbolos, cores e elementos espaciais quando necessário, sem depender de um único recurso.",
+      "items": [
+        "Prever mapas que combinem representação espacial, nomes e símbolos dos destinos.",
+        "Utilizar cores de setor acompanhadas de letras, números ou símbolos, trazendo identidade.",
+        "Relacionar os materiais dos acessos aos códigos apresentados na sinalização.",
+        "Produzir placas que associem nome do ambiente e pictograma."
+      ],
+      "image": {
+        "src": "/cartilha/orientacao-diretriz-07.webp",
+        "width": 1050,
+        "height": 687,
+        "alt": "Pessoa consulta placas que combinam nomes, símbolos e códigos de cor ao longo de um corredor."
+      }
+    },
+    {
+      "title": "Criar referências ao longo de todo o percurso",
+      "description": "Evitando que o usuário dependa apenas de uma placa localizada no destino final.",
+      "items": [
+        "Instalar identificação dos pavimentos em todos os patamares e halls de elevadores.",
+        "Identificar os setores nos acessos e também nos pontos intermediários do caminho.",
+        "Criar nichos, painéis ou elementos fixos reconhecíveis ao longo dos corredores.",
+        "Distribuir placas de confirmação em trechos longos de circulação.",
+        "Repetir os códigos de orientação após bifurcações, mudanças de direção e transições."
+      ],
+      "image": {
+        "src": "/cartilha/orientacao-diretriz-08.webp",
+        "width": 1050,
+        "height": 691,
+        "alt": "Diretório no início e placas ao longo de um corredor com portas e referências visuais."
+      }
+    },
+    {
+      "title": "Diferenciar setores e pavimentos",
+      "description": "Diferenciar visualmente setores e pavimentos, utilizando estratégias coerentes de cores, materiais, iluminação ou elementos arquitetônicos.",
+      "items": [
+        "Aplicar uma cor de referência em pontos específicos de cada setor ou pavimento.",
+        "Criar elementos arquitetônicos próprios para cada conjunto, como nichos ou pórticos.",
+        "Manter os códigos de identificação nas placas, mapas e diretórios do edifício.",
+        "Utilizar números e símbolos de grande leitura nos halls das circulações verticais."
+      ],
+      "image": {
+        "src": "/cartilha/orientacao-diretriz-09.webp",
+        "width": 1050,
+        "height": 714,
+        "alt": "Hall com escada e identificação em cor e número nos pavimentos."
+      }
+    },
+    {
+      "title": "Criar transições compreensíveis entre setores",
+      "description": "Utilizando mudanças graduais de materiais, iluminação, configuração ou referências espaciais.",
+      "items": [
+        "Prever halls ou pequenos espaços intermediários entre setores distintos.",
+        "Manter um revestimento comum de circulação durante a transição.",
+        "Introduzir o material do próximo setor em um painel ou elemento de acesso.",
+        "Evitar diferenças bruscas de iluminação nos limites entre ambientes.",
+        "Posicionar a identificação do novo setor antes ou junto à transição, confirmando a mudança de localização."
+      ],
+      "image": {
+        "src": "/cartilha/orientacao-diretriz-10.webp",
+        "width": 1050,
+        "height": 678,
+        "alt": "Transição entre uma recepção e um corredor, com sinalização no eixo principal."
+      }
+    },
+    {
+      "title": "Evitar excesso de informações no mesmo ponto",
+      "description": "Evitar excesso de informações em um mesmo ponto, priorizando somente aquilo que é necessário para a decisão naquele momento.",
+      "items": [
+        "Reservar os diretórios completos para entradas e halls de distribuição.",
+        "Distribuir informações complementares em pontos posteriores do percurso.",
+        "Separar suportes de orientação dos painéis de avisos e publicidade.",
+        "Prever superfícies livres ao redor das placas, evitando fundos com padrões marcantes.",
+        "Limitar as placas das bifurcações aos destinos relevantes para aquela escolha."
+      ],
+      "image": {
+        "src": "/cartilha/orientacao-diretriz-11.webp",
+        "width": 1050,
+        "height": 769,
+        "alt": "Encontro de corredores com placas que mostram os destinos relevantes para a bifurcação."
+      }
+    },
+    {
+      "title": "Prever mapas em pontos estratégicos",
+      "description": "Ou representações gerais em pontos estratégicos, principalmente nas áreas de entrada e distribuição de edifícios complexos.",
+      "items": [
+        "Prever mapas dos pavimentos nos halls de elevadores e escadas.",
+        "Criar uma área de aproximação e consulta fora da faixa principal de circulação, com iluminação adequada.",
+        "Orientar cada mapa de maneira coerente com a posição de quem o consulta.",
+        "Instalar mapas gerais próximos à entrada, antes da distribuição para os setores.",
+        "Indicar claramente a posição “Você está aqui”."
+      ],
+      "image": {
+        "src": "/cartilha/orientacao-diretriz-12.webp",
+        "width": 1050,
+        "height": 706,
+        "alt": "Mapa de orientação posicionado no hall, fora da faixa principal de circulação."
+      }
+    },
+    {
+      "title": "Utilizar elementos naturais e vistas externas",
+      "description": "Utilizar elementos naturais ou vistas externas como referências espaciais, quando disponíveis e adequados ao contexto.",
+      "items": [
+        "Controlar o sol e os reflexos nas aberturas, mantendo as referências visíveis durante o uso.",
+        "Criar pátios visíveis a partir de diferentes pontos do edifício.",
+        "Utilizar aberturas nas áreas de distribuição para permitir reconhecer a posição em relação ao exterior.",
+        "Posicionar janelas no final de corredores para enquadrar referências externas."
+      ],
+      "image": {
+        "src": "/cartilha/orientacao-diretriz-13.webp",
+        "width": 1050,
+        "height": 726,
+        "alt": "Janela ao fim do corredor enquadra uma árvore no pátio e um edifício ao fundo."
+      }
+    },
+    {
+      "title": "Manter os percursos visualmente desobstruídos",
+      "description": "Evitando mobiliários, objetos decorativos ou elementos que dificultem a identificação do caminho.",
+      "items": [
+        "Posicionar vasos e jardineiras fora das linhas de visão dos destinos e das placas.",
+        "Prever portas cuja abertura não encubra a sinalização nem bloqueie o caminho.",
+        "Reservar locais próprios para filas, evitando sua formação sobre os percursos principais.",
+        "Recuar bancos, bebedouros e lixeiras em nichos ou faixas laterais."
+      ],
+      "image": {
+        "src": "/cartilha/orientacao-diretriz-14.webp",
+        "width": 1050,
+        "height": 789,
+        "alt": "Corredor com passagem livre e mobiliário recuado nas laterais."
+      }
+    }
+  ]
+}
